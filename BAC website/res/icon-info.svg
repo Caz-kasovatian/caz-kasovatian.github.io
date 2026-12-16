@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="1200"
+   height="1200"
+   viewBox="0 0 317.5 317.49999"
+   version="1.1"
+   id="svg1"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <title
+     id="title1">background</title>
+  <defs
+     id="defs1" />
+  <g
+     id="layer1"
+     transform="translate(-327.5)">
+    <path
+       style="fill:#00a4ff;fill-opacity:1;fill-rule:evenodd;stroke:#060606;stroke-width:0;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:24.5;stroke-opacity:1;paint-order:normal"
+       d="m 431.90236,295.86428 h 105.55962 l 1.48675,-40.88578 h -24.53145 l 3.71687,-124.74333 -66.16059,1.48676 6.6904,122.5132 h -30.47848 z"
+       id="path34" />
+    <circle
+       style="fill:#00a4ff;fill-opacity:1;fill-rule:evenodd;stroke:#060606;stroke-width:0;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:24.5;stroke-opacity:1;paint-order:normal"
+       id="path35"
+       cx="485.05386"
+       cy="70.249184"
+       r="40.514076" />
+    <circle
+       style="fill:#ffffff;fill-opacity:1;fill-rule:evenodd;stroke:#060606;stroke-width:0;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:24.5;stroke-opacity:1;paint-order:normal"
+       id="circle35"
+       cx="469.81464"
+       cy="57.983456"
+       r="18.584438" />
+  </g>
+  <metadata
+     id="metadata1">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:title>background</dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+</svg>
