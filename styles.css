@@ -1,0 +1,185 @@
+.logo{
+    max-width: 120px;
+    min-width: 50px;
+    display:inline;
+    margin-left: 5px;
+    margin-right: 5px;
+    }
+.menubar{
+    display:inline-block;
+    padding:2px;
+    border-radius:20px;
+    background-color:mintcream;
+    float:right;
+    width:auto;
+    margin:5px;
+
+    }
+.titlebar{
+    overflow:auto;
+    background:linear-gradient(to        top,white,green);
+    padding: 5px;
+    min-width: 275px;
+    min-height: 85px;
+    max-height: 150px;
+    border-radius:5px 30px 5px 5px;
+    margin-left:10px;
+    margin-right:10px;
+    margin-top:10px
+}
+.spacer{
+    margin-top:100px;
+}
+
+.body-title{
+    text-align:center;
+    rotate:-10deg;
+    color:white;
+}
+
+
+.titlebar-title{
+    display:inline-block;
+    font-style:italic;
+    margin-bottom:5px;
+    color:white;
+    position:relative;
+    bottom:25px;
+    text-align:left;
+    text-decoration:underline;
+    text-underline-offset:5px;
+    }
+.menubutton{
+    display:inline-block;
+    padding:5px;
+    margin-left: 5px;
+    margin-right:5px;
+    margin-top:5px;
+    margin-bottom:5px;
+    border-radius:20px;
+    outline:2px solid grey;
+    background:radial-gradient(circle at 0%, white,lightgrey);
+    transition: top 0.2s;
+    position:relative;
+    top:0px;
+    }
+
+.introduction{
+    padding:15px;
+    background-color:rgb(255 255 255/0.5);
+    min-height:100%;
+    min-width:150px;
+    margin-left:auto;
+    margin-right:auto;
+    margin-top:100px;
+    border-radius:20px;
+    backdrop-filter: blur(5px);
+    }
+body{
+    background-image: URL("./res/drone-camping.jpeg") ;
+    background-repeat:no-repeat;
+    background-attachment:fixed;
+    background-size:cover;
+}
+.introduction-text{
+    text-align:center;
+    }
+.frame{
+    outline: 4px ridge lightgrey;
+    }
+.menubutton:hover{
+    background:radial-gradient(circle at 50%, white,lightgrey);
+    top:1px;
+    }
+footer{
+    background:linear-gradient(to        bottom,white,green);
+    padding: 0px;
+    min-width: 420px;
+    min-height: 85px;
+    max-height: 150px;
+    border-radius:5px 5px 5px 5px;
+    margin-top: 40px;
+    margin-left:10px;
+    margin-right:10px;
+}
+.footer-text{
+    text-align:center;
+    position:relative;
+    bottom:45px;
+    float:right;
+    margin-right:15px
+
+}
+.footer-logo-holder{
+    position:relative;
+    top:15px;
+}
+.decorative-container-1{
+    margin-top:40px;
+    text-align:left;
+    background:rgb(0 0 100/0.5);
+    min-width:300px;
+    margin-left:auto;
+    margin-right:auto;
+    border-radius:20px;
+    padding-left:15px;
+    padding-right: 15px;
+    backdrop-filter: blur(10px);
+    color: white;
+
+}
+.opening-times{
+    display:inline-block;
+    margin-left:auto}
+
+.number-holder{
+    display:inline-block;
+    margin:5px;
+    border-radius:5px;
+    padding:5px;
+    background-color:white;
+    color:green;
+}
+
+
+.w200{
+    max-width:200px
+}
+.w250{
+    max-width:250px
+}
+.w300{
+    max-width:300px
+}
+.w350{
+    max-width:350px
+}
+.w400{
+    max-width:400px
+}
+.w450{
+    max-width:450px
+}
+.w500{
+    max-width:500px
+}
+.w550{
+    max-width:550px
+}
+.w600{
+    max-width:600px
+}
+.animate {
+    animation-duration: 2s;
+    animation-name: scale;
+}
+
+@keyframes scale {
+    from {
+        scale: 1 0%;
+    }
+
+    to {
+        scale: 1 100%;
+    }
+}
